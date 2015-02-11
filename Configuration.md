@@ -25,13 +25,9 @@ For example:
 
 	$CONFIGURATION = array(
 		"db" => array(
-			"type" => "mysql",
-			"database" => "mollify",
-			"user" => "mollify",
-			"password" => "mollify",
-			"charset" => "utf8"
+			// DB CONFIGURATION OPTIONS HERE
 		),
-		// OTHER CONFIGURATION OPTIONS HERE...
+		// OTHER CONFIGURATION OPTIONS HERE
 	
 		"plugins" => array(
 			// PLUGIN CONFIGURATION HERE
@@ -46,3 +42,41 @@ Mollify supports MySQL and SQLite databases, either directly or via PDO interfac
 
 Before installing Mollify, you have to create MySQL user and database for Mollify, and grant the new user CREATE/INSERT/UPDATE/DELETE rights for the created database.
 
+	$CONFIGURATION = array(
+		"db" => array(
+			"type" => "mysql",
+			"user" => "mollify",
+			"password" => "mollify",
+	
+			"host" => "localhost", // optional
+			"database" => "mollify", // optional
+			"table_prefix" => "mollify_", // optional
+			"charset" => "utf8" // optional
+	
+			"engine" => "innodb" // optional, used only in installation
+		),
+	);
+
+Values "`host`", "`database`", "`table_prefix`" and "`engine`" are optional. If these are not defined, it is assumed that MySQL server is running on localhost, database is called "`mollify`" and tables are accessed without name prefix.
+
+With localhost database, you can also provide socket for the connection:
+
+        "socket" => "/tmp/mysql5.sock"
+
+Default MySQL engine used is InnoDB. With option "`engine`" you can change this (**NOTE** used only on installation).
+
+        "engine" => "myisam";
+
+Using MySQL via PDO can be configured like this:
+
+	$CONFIGURATION = array(
+		"db" => array(
+			"type" => "pdo",
+			"str" => "mysql:host=localhost;dbname=mollify",
+			"user" => "mollify",
+			"password" => "mollify",
+	
+			"table_prefix" => "mollify_", // optional
+			"charset" => "utf8" // optional
+		),
+	);
