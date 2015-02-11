@@ -40,7 +40,9 @@ Mollify supports MySQL and SQLite databases, either directly or via PDO interfac
 
 ### MySQL
 
-Before installing Mollify, you have to create MySQL user and database for Mollify, and grant the new user CREATE/INSERT/UPDATE/DELETE rights for the created database.
+Before installing Mollify, create MySQL user and database for Mollify, and grant the new user CREATE/INSERT/UPDATE/DELETE rights for the created database.
+
+Create configuration file with MySQL database information, for example:
 
 	$CONFIGURATION = array(
 		"db" => array(
@@ -78,5 +80,31 @@ Using MySQL via PDO can be configured like this:
 	
 			"table_prefix" => "mollify_", // optional
 			"charset" => "utf8" // optional
+		),
+	);
+
+### SQLite
+
+Create configuration file with SQLite database information, for example:
+
+	$CONFIGURATION = array(
+		"db" => array(
+			"type" => "sqlite",
+			"file" => "db.file"
+		),
+	);
+
+Value "`file`" defines the location of the SQLite database file. **NOTE** Using absolute path is recommended.
+
+For SQLite version 3, use type value "`sqlite3`".
+
+Using SQLite via PDO can be configured like this:
+
+	$CONFIGURATION = array(
+		"db" => array(
+			"type" => "pdo",
+			"str" => "sqlite:mollify.db",
+			"user" => "mollify",
+			"password" => "mollify"
 		),
 	);
