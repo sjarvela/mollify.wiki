@@ -6,6 +6,31 @@ Mollify app has two configurations
 
 # Client configuration
 
+Client configuration is defined in index.html.
+
+    <script type="text/javascript">
+        $(document).ready(function() {
+                mollify.App.init({
+                        "service-path": "backend/",                     // service path
+                        "limited-http-methods" : false,                 // limited HTTP methods
+                        "view-url": false,                              // reflect view in url
+                        "file-view": {                                  // file view options
+                                "drop-type": ...,                       // customize drag&drop operation
+                                "create-empty-file-action": false,      // create empty file
+                                "default-view-mode": "list",            // default view mode
+                                "icon-view-thumbnails": false,          // show icon thumbnails in icon view mode
+                                "list-view-columns": {
+                                        ...                             // file list column setup
+                                },
+                                ...
+                        }},
+                        [
+                                ...                                     // client plugins
+                        ]
+                );
+        });
+    </script>
+
 # Backend configuration
 
 Backend configuration file is located under folder "`backend`". Example configuration files can be found from "`backend/examples`".
