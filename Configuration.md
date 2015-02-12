@@ -22,7 +22,7 @@ Application is configured in the js app initialization, and the syntax of the in
         });
     </script>
 
-For all possible configuration options, see [[Client Configuration Options | ClientConfigurationOptions]].
+For all possible configuration options, see [[Client Configuration Options | Client-configuration-options]].
 
 # 2. Backend configuration
 
@@ -46,7 +46,7 @@ For example:
 		// OTHER CONFIGURATION OPTIONS HERE
 	);
 
-For all possible configuration options, see [[Backend Configuration Options | BackendConfigurationOptions]].
+For all possible configuration options, see [[Backend Configuration Options | Backend-configuration-options]].
 
 ## 2.1. Database
 
@@ -123,14 +123,31 @@ Using SQLite via PDO can be configured like this:
 		),
 	);
 
-## 2.2. Plugins
+## 2.2. Plugin configuration
 
-For example:
+Backend plugins are defined in option "plugins" with following syntax:
 
 	$CONFIGURATION = array(
 		...
 	
 		"plugins" => array(
-			// PLUGIN CONFIGURATION HERE
+			"PluginA" => array(),
+			"PluginB" => array()
 		)
 	);
+
+Each plugin can have configuration options that are defined in the PHP array, for example:
+
+	$CONFIGURATION = array(
+		...
+	
+		"plugins" => array(
+			"PluginA" => array(
+				"plugin_option_1" => "value",
+				"plugin_option_2" => "value2",
+			),
+			"PluginB" => array()
+		)
+	);
+
+See [[available plugins | Plugins]] and plugin specific configuration instructions.
