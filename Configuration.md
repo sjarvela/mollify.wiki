@@ -6,7 +6,7 @@ Mollify app has two configurations
 
 # 1. Client configuration
 
-Client configuration is defined in index.html.
+Client configuration is defined in `index.html`.
 
     <script type="text/javascript">
         $(document).ready(function() {
@@ -44,7 +44,7 @@ Syntax of the "`configuration.php`" is following:
 
 All possible configuration options, coming.
 
-At minimum, define option "db" for database configuration, and "plugins" to configure plugins.
+At minimum, define option "`db`" for database configuration, and "`plugins`" to configure plugins.
 
 For example:
 
