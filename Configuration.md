@@ -6,30 +6,23 @@ Mollify app has two configurations
 
 # 1. Client configuration
 
-Client configuration is defined in `index.html`.
+Client configuration is defined in the application web page (`index.html`), and installation package has an example page.
+
+Application is configured in the js app initialization, and the syntax of the initialization call is following:
 
     <script type="text/javascript">
         $(document).ready(function() {
                 mollify.App.init({
-                        "service-path": "backend/",                     // service path
-                        "limited-http-methods" : false,                 // limited HTTP methods
-                        "view-url": false,                              // reflect view in url
-                        "file-view": {                                  // file view options
-                                "drop-type": ...,                       // customize drag&drop operation
-                                "create-empty-file-action": false,      // create empty file
-                                "default-view-mode": "list",            // default view mode
-                                "icon-view-thumbnails": false,          // show icon thumbnails in icon view mode
-                                "list-view-columns": {
-                                        ...                             // file list column setup
-                                },
-                                ...
-                        }},
+                                ... // CONFIGURATION OPTIONS
+                        },
                         [
-                                ...                                     // client plugins
+                                ... // CLIENT PLUGINS
                         ]
                 );
         });
     </script>
+
+For all possible configuration options, see [[Client Configuration Options | ClientConfigurationOptions]].
 
 # 2. Backend configuration
 
@@ -42,9 +35,7 @@ Syntax of the "`configuration.php`" is following:
 		"option_key_2" => "value2"
 	);
 
-All possible configuration options, coming.
-
-At minimum, define option "`db`" for database configuration, and "`plugins`" to configure plugins.
+At minimum, define option "`db`" for database configuration.
 
 For example:
 
@@ -53,11 +44,9 @@ For example:
 			// DB CONFIGURATION OPTIONS HERE
 		),
 		// OTHER CONFIGURATION OPTIONS HERE
-	
-		"plugins" => array(
-			// PLUGIN CONFIGURATION HERE
-		)
 	);
+
+For all possible configuration options, see [[Backend Configuration Options | BackendConfigurationOptions]].
 
 ## 2.1. Database
 
@@ -132,4 +121,16 @@ Using SQLite via PDO can be configured like this:
 			"user" => "mollify",
 			"password" => "mollify"
 		),
+	);
+
+## 2.2. Plugins
+
+For example:
+
+	$CONFIGURATION = array(
+		...
+	
+		"plugins" => array(
+			// PLUGIN CONFIGURATION HERE
+		)
 	);
