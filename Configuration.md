@@ -4,7 +4,7 @@ Mollify app has two configurations
 * Client configuration
 * Backend configuration
 
-# Client configuration
+# 1. Client configuration
 
 Client configuration is defined in index.html.
 
@@ -31,15 +31,15 @@ Client configuration is defined in index.html.
         });
     </script>
 
-# Backend configuration
+# 2. Backend configuration
 
-Backend configuration file is located under folder "`backend`". Example configuration files can be found from "`backend/examples`".
+Backend configuration file is "`configuration.php`" located under folder "`backend`". Example configuration files can be found from "`backend/examples`".
 
-Syntax of the configuration file is following:
+Syntax of the "`configuration.php`" is following:
 
 	$CONFIGURATION = array(
-		"name" => "value",
-		"name2" => "value2"
+		"option_key" => "value",
+		"option_key_2" => "value2"
 	);
 
 All possible configuration options, coming.
@@ -59,11 +59,11 @@ For example:
 		)
 	);
 
-## Database
+## 2.1. Database
 
 Mollify supports MySQL and SQLite databases, either directly or via PDO interface.
 
-### MySQL
+### 2.1.1. MySQL
 
 Before installing Mollify, create MySQL user and database for Mollify, and grant the new user CREATE/INSERT/UPDATE/DELETE rights for the created database.
 
@@ -108,7 +108,7 @@ Using MySQL via PDO can be configured like this:
 		),
 	);
 
-### SQLite
+### 2.1.2. SQLite
 
 Create configuration file with SQLite database information, for example:
 
