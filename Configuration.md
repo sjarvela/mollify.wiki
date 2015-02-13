@@ -8,6 +8,8 @@ Mollify app has two configurations
 
 Client configuration is defined in the application web page (`index.html`), and installation package has an example page.
 
+## 1.1. Syntax
+
 Application is configured in the js app initialization, and the syntax of the initialization call is following:
 
     <script type="text/javascript">
@@ -24,6 +26,31 @@ Application is configured in the js app initialization, and the syntax of the in
 
 For all possible configuration options, see [[Client Configuration Options | Client-configuration-options]].
 
+## 1.2. Plugin configuration
+
+Client plugins are configured in the init call plugins array, for example:
+
+    <script type="text/javascript">
+        $(document).ready(function() {
+                mollify.App.init({
+                                ...
+                        },
+                        [
+                                new mollify.plugin.PluginA(),
+                                new mollify.plugin.PluginB()
+                        ]
+                );
+        });
+    </script>
+
+Possible plugin options can be passed in the plugin constructor, for example:
+
+    new mollify.plugin.PluginA({
+        "plugin_option_1" : "value",
+        "plugin_option_2" : "value2"
+    })
+
+See [[available plugins | Plugins]] and plugin specific configuration instructions.
 # 2. Backend configuration
 
 Backend configuration file is "`configuration.php`" located under folder "`backend`". Example configuration files can be found from "`backend/examples`".
