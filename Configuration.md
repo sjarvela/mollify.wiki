@@ -55,6 +55,8 @@ See [[available plugins | Plugins]] and plugin specific configuration instructio
 
 Backend configuration file is "`configuration.php`" located under folder "`backend`". Example configuration files can be found from "`backend/examples`".
 
+## 2.1. Syntax
+
 Syntax of the "`configuration.php`" is following:
 
 	$CONFIGURATION = array(
@@ -75,11 +77,11 @@ For example:
 
 For all possible configuration options, see [[Backend Configuration Options | Backend-configuration-options]].
 
-## 2.1. Database
+## 2.2. Database
 
 Mollify supports MySQL and SQLite databases, either directly or via PDO interface.
 
-### 2.1.1. MySQL
+### 2.2.1. MySQL
 
 Before installing Mollify, create MySQL user and database for Mollify, and grant the new user CREATE/INSERT/UPDATE/DELETE rights for the created database.
 
@@ -124,7 +126,7 @@ Using MySQL via PDO can be configured like this:
 		),
 	);
 
-### 2.1.2. SQLite
+### 2.2.2. SQLite
 
 Create configuration file with SQLite database information, for example:
 
@@ -150,7 +152,7 @@ Using SQLite via PDO can be configured like this:
 		),
 	);
 
-## 2.2. Plugin configuration
+## 2.3. Plugin configuration
 
 Backend plugins are defined in option "plugins" with following syntax:
 
