@@ -38,6 +38,8 @@ History plugin has following options:
   * exposed via web server (ie. use location outside web root), only PHP needs read/write access to it
   * accessed/modified by other than plugin itself, as any modifications to the internal version data files may corrupt versioning. This includes a) publishing the folder in Mollify itself b) modifying the files directly with FTP  or server filesystem etc
 
+Example full configuration:
+
 	$CONFIGURATION = array(
 		...
 		"plugins" => array(
