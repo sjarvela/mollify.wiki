@@ -64,16 +64,7 @@ Syntax of the "`configuration.php`" is following:
 		"option_key_2" => "value2"
 	);
 
-At minimum, define option "`db`" for database configuration.
-
-For example:
-
-	$CONFIGURATION = array(
-		"db" => array(
-			// DB CONFIGURATION OPTIONS HERE
-		),
-		// OTHER CONFIGURATION OPTIONS HERE
-	);
+At minimum, define option "`db`" for database configuration, see chapter "2.2. Database" below.
 
 For all possible configuration options, see [[Backend Configuration Options | Backend-configuration-options]].
 
