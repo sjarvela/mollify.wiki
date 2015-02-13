@@ -4,3 +4,4 @@
  * [[Backend configuration options|Backend-configuration-options]]
 * [[Plugins|Plugins]]
  * [[Quota|Quota-plugin]]
+ * [[History|History-plugin]]
