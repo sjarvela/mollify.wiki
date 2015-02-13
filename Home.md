@@ -1,1 +1,3 @@
-Welcome to the mollify wiki!
+Mollify is web document management and sharing platform.
+
+For features, screenshots, downloads etc, visit project web page is at http://www.mollify.org.
