@@ -2,13 +2,20 @@ Mollify can have both client and backend plugins, and some plugin packages have 
 
 Installation package contains plugins which only needs to be configured, see "Built-in plugins" below, and plugin specific instructions on how to configure them.
 
-Additional plugins are installed simply by downloading the plugin package and unzipping them into "backend/plugin" folder, and registering them in configuration.
+# Installation
 
 For syntax on how to register plugin in client or backend configuration, see [[Configuration|Configuration]].
 
+Additional plugins, which are not included in installation package, are installed simply by unzipping the package into "backend/plugin" folder, and registering them in configuration according to instructions.
+
 Whenever backend plugins are installed or updated, open the Mollify updater util to check if database update is required.
 
+# Available plugins
+
 ## Commercial Plugins
+
+Following plugins are released with Commercial Plugin license (for more information, see [http://www.mollify.org/license.php])
+
   * [QuotaPlugin Quota]
   * [HistoryPlugin History]
 
