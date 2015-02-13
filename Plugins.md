@@ -14,10 +14,10 @@ Whenever backend plugins are installed or updated, open the Mollify updater util
 
 ## Commercial Plugins
 
-Following plugins are released with Commercial Plugin license (for more information, see [http://www.mollify.org/license.php])
+Following plugins are released with Commercial Plugin license (for more information, see [license page](http://www.mollify.org/license.php)).
 
-  * [QuotaPlugin Quota]
-  * [HistoryPlugin History]
+  * [[Quota|Quota-plugin]]
+  * [[History|History-plugin]]
 
 ## Built-in Plugins
   * [EventLoggingPlugin Event logging]
