@@ -1,5 +1,3 @@
-# Introduction =
-
 Folder quota plugin allows setting maximum space for a folder.
 
 For a user, quota is visible in the file view header. When any action (upload, copy, move etc) would exceed the quota available, it is rejected.
@@ -11,6 +9,8 @@ Quota is set by admin in root folder level:
 ![Quota admin](http://www.mollify.org/images/screenshots/quota_admin.png)
 
 # Installation & Configuration
+
+Quota plugin requires Mollify version 2.6 or later.
 
 Quota plugin is installed with following steps:
 
