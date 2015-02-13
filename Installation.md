@@ -2,7 +2,7 @@
 
 1. Download latest installation package from http://www.mollify.org/download/latest.php
 2. Unzip Mollify installation package (for example with command "`unzip mollify_[VER].zip`")
-3. Copy extracted directory "mollify" into your web server root directory (or any other place of your choice)
+3. Copy extracted folder "`mollify`" into your web server root foolder (or any other place of your choice)
 4. Open installer at address "`http://your.host.name/mollify/backend/install/`". Installer will guide you through the configuration, for more information see [[Configuration|Configuration]].
 5. Log in as admin and choose "Configuration" in app header to configure users and published folders
 
