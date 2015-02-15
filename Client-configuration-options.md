@@ -64,7 +64,7 @@ Also, value can be a function where custom logic can be defined, for example:
 		"drop-type": function(to, i) {
 			// "to" is the target folder
 			// "i" is dragged item/items
-
+	
 			if (window.isArray(i)) {
 				//dragging multiple items
 				return "copy";
@@ -72,7 +72,7 @@ Also, value can be a function where custom logic can be defined, for example:
 			// dragging single item
 			var copy = (to.root_id != i.root_id);
 			return copy ? "copy" : "move";
-                }
+		}
 	}
 
 In this example multiple items are always copied, and single item copied when dragged from different root folder.
