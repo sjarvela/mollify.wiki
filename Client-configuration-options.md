@@ -24,20 +24,17 @@ Following settings are available in client configuration:
 		});
 	</script>
 
-== Service path (`service-path`) ==
+## Service path (`service-path`)
 
 Location of the backend script relative to the index.html file.
 
-== Reflect view in URL (`view-url`) ==
+## Reflect view in URL (`view-url`)
 
 Mollify can reflect the current view in the browser url (if browser supports history pushState). By default this is disabled.
 
-* More setting descriptions coming soon *
+## File view options
 
-
-= File view options =
-
-== Drag&drop operation (`drop-type`) ==
+### Drag&drop operation (`drop-type`)
 
 By default, drag&drop has following logic:
   * if dragging single item, and it is from same root folder, item is moved
@@ -48,26 +45,21 @@ With this setting it is possible to customize the operation.
 
 Setting can have single constant value that is applied always, for example:
 
-{{{
 	"file-view": {
                 "drop-type": "copy"
 	}
-}}}
 
 Setting can also have different values for dragging&dropping single or multiple items:
 
-{{{
 	"file-view": {
                 "drop-type": {
 			single: "move",
 			multi: "copy"
 		}
 	}
-}}}
 
 Also, value can be a function where custom logic can be defined, for example:
 
-{{{
 	"file-view": {
 		"drop-type": function(to, i) {
 			// "to" is the target folder
@@ -82,81 +74,78 @@ Also, value can be a function where custom logic can be defined, for example:
 			return copy ? "copy" : "move";
                 }
 	}
-}}}
 
 In this example multiple items are always copied, and single item copied when dragged from different root folder.
 
 Values can be "copy" or "move".
 
-== Create empty file (`create-empty-file-action`) ==
+### Create empty file (`create-empty-file-action`)
 
 Action "create empty file" is not shown by default. With this setting, it can be enabled in folder action menu.
 
-== Icon view thumbnails (`icon-view-thumbnails`) ==
+### Icon view thumbnails (`icon-view-thumbnails`)
 
 With this option, icon view can display supported images (gif, png, jpg, jpeg) with thumbnail. Requires thumbnail feature enabled in backend [https://code.google.com/p/mollify/wiki/BackendSettings#Enable_thumbnails_(_enable_thumbnails_)]
 
-== Default view mode (`default-view-mode`) ==
+### Default view mode (`default-view-mode`)
 
 View mode selected when Mollify is launched, options are "`list`" (default), "`small-icon`" and "`large-icon`".
 
-== File list column customization ==
+### File list column customization
 
 File list columns can be customized with setting 'list-view-columns'.
 
 The setting accepts following format:
 
-{{{
-<script type="text/javascript">
-	mollify.App.init({
-		"file-view": {
-			"list-view-columns": {
-				"column-1-id": { column-1-settings: "" },
-				"column-2-id": { column-2-settings: "" },
-				...
+	<script type="text/javascript">
+		mollify.App.init({
+			"file-view": {
+				"list-view-columns": {
+					"column-1-id": { column-1-settings: "" },
+					"column-2-id": { column-2-settings: "" },
+					...
+				}
 			}
-		}
-	});
-</script>
-}}}
+		});
+	</script>
 
 Column ID identifies the data shown, which can be either built-in predefined column or plugin provided. 
 
 Mollify provides following columns:
- * 'name': File or folder name
- * 'type': File or folder type description
- * 'size': File size
- * 'file-modified': Last modification time
- * 'item-description': Item description
+
+* 'name': File or folder name
+* 'type': File or folder type description
+* 'size': File size
+* 'file-modified': Last modification time
+* 'item-description': Item description
 
 Following plugins provide more column data:
+
   * [http://code.google.com/p/mollify/wiki/CommentsPlugin#File_list_columns Comments]
 
 Column settings accepts following settings:
- * 'title': Text key (in localization file) shown in the column title. If not provided, default title used
- * 'sortable': Is column sortable
- * 'width': Column width in pixels
- * 'min-width': Column minimum width in pixels
+
+* 'title': Text key (in localization file) shown in the column title. If not provided, default title used
+* 'sortable': Is column sortable
+* 'width': Column width in pixels
+* 'min-width': Column minimum width in pixels
 
 Example configuration:
 
-{{{
-<script type="text/javascript">
-	mollify.App.init({
-		"list-view-columns": {
-			"name": {width: 250},
-			"type": {title:"myOwnColumnTitleKey"},
-			"size": {}
-		}
-	});
-</script>
-}}}
+	<script type="text/javascript">
+		mollify.App.init({
+			"list-view-columns": {
+				"name": {width: 250},
+				"type": {title:"myOwnColumnTitleKey"},
+				"size": {}
+			}
+		});
+	</script>
 
-== Actions customizations ==
+### Actions customizations
 
 File list actions can be customized with following syntax:
 
-{{{
 	mollify.App.init({
 		"file-view": {	
 			actions: {
@@ -173,7 +162,6 @@ File list actions can be customized with following syntax:
 			}
 		},
 		...
-}}}
 
 The object "actions" has can define following actions:
   * onClick (for regular click in file list)
