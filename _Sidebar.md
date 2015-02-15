@@ -2,6 +2,7 @@
 * [[Configuration|Configuration]]
  * [[Client configuration options|Client-configuration-options]]
  * [[Backend configuration options|Backend-configuration-options]]
+* [[Troubleshooting|Troubleshooting]]
 * [[Plugins|Plugins]]
  * [[Quota|Quota-plugin]]
  * [[History|History-plugin]]
