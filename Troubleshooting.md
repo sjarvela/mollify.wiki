@@ -4,35 +4,35 @@ If none of those help with your problem, do following steps before reporting new
 
 1. Check for configuration file errors
 
-Modify script "`backend/check.php`" and enable the script as instructed in the file. Open url in your browser: `http://yourhost/backend/check.php`. If the script tells that file is OK, continue with other steps. Otherwise correct the problem as instructed, and try again.
+    Modify script "`backend/check.php`" and enable the script as instructed in the file. Open url in your browser: `http://yourhost/backend/check.php`. If the script tells that file is OK, continue with other steps. Otherwise correct the problem as instructed, and try again.
 
 2. Enable server side logging by adding following settings in `configuration.php`:
 
 
-	$CONFIGURATION = array(
-		...,
-		"debug" => TRUE
-	);
+		$CONFIGURATION = array(
+			...,
+			"debug" => TRUE
+		);
 
-This enables detailed logging in the backend, and it will be written in PHP error log file. If you don't know where this file is, ask your service provider.
+	This enables detailed logging in the backend, and it will be written in PHP error log file. If you don't know where this file is, ask your service provider.
 
-In case that service provider does not allow access to the log file, custom log file can be set up with following:
+	In case that service provider does not allow access to the log file, custom log file can be set up with following:
 
-	$CONFIGURATION = array(
-		...,
-		"debug" => TRUE,
-		"debug_log" => "/mollify/debug.log", // CHANGE THIS
-	);
+		$CONFIGURATION = array(
+			...,
+			"debug" => TRUE,
+			"debug_log" => "/mollify/debug.log", // CHANGE THIS
+		);
 
-The debug log file path must be located in a folder where PHP has read and write permissions. Using absolute path is recommended.
+	The debug log file path must be located in a folder where PHP has read and write permissions. Using absolute path is recommended.
 
 3. Recreate the error situation
 
 4. Get the log
 
-Get the debug log from PHP error log, or from custom log file (if defined).
+	Get the debug log from PHP error log, or from custom log file (if defined).
 
-Optionally, log can be retrieved with browser: `http://yourhost/backend/r.php/debug`. This option applies only to admin users, and the log is emptied every time this url is opened.
+	Optionally, log can be retrieved with browser: `http://yourhost/backend/r.php/debug`. This option applies only to admin users, and the log is emptied every time this url is opened.
 
 5. Copy the debug info and attach into error report
 
@@ -98,7 +98,7 @@ Mollify operates on UTF-8, so all the data handled must be in UTF-8. First make 
 
 If this is correct, then most likely your filesystem does not operate on UTF-8 (usually Windows). In this case you need to configure charset conversion:
 
-1. If you are using MySQL, make sure the charset used is UTF-8. If not sure, you can add following variable: {{{$DB_CHARSET = "utf8";}}}
+1. If you are using MySQL, make sure the charset used is UTF-8. See [[Configuration|Configuration]].
 
 2. Setup conversion as instructed in [http://code.google.com/p/mollify/wiki/BackendSettings#Convert_filesystem_filenames_(_convert_filenames_)]
 
