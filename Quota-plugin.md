@@ -14,9 +14,9 @@ Quota plugin requires Mollify version 2.6 or later.
 
 Quota plugin is installed with following steps:
 
-  # Extract plugin zip package into "backend/plugin" folder
-  # Add plugin configuration into "configuration.php" (see configuration options below)
-  # Run Mollify updater
+1. Extract plugin zip package into "backend/plugin" folder
+2. Add plugin configuration into "configuration.php" (see configuration options below)
+3. Run Mollify updater
 
 Example minimum configuration:
 
