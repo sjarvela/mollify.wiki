@@ -183,7 +183,6 @@ Possible return value for the action functions:
   * `"open_popup"`: opens the popup
   * `"open_menu"`: opens the action menu
   * `"go_into_folder"`: goes into the folder (if item is folder)
-
   * `false` or no return value: default action
   * `true`: default action is skipped (used for custom actions)
 
