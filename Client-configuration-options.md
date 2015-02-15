@@ -46,13 +46,13 @@ With this setting it is possible to customize the operation.
 Setting can have single constant value that is applied always, for example:
 
 	"file-view": {
-                "drop-type": "copy"
+		"drop-type": "copy"
 	}
 
 Setting can also have different values for dragging&dropping single or multiple items:
 
 	"file-view": {
-                "drop-type": {
+		"drop-type": {
 			single: "move",
 			multi: "copy"
 		}
