@@ -6,13 +6,14 @@
 4. Open installer at address "`http://your.host.name/mollify/backend/install/`". Installer will guide you through the configuration, for more information see [[Configuration|Configuration]].
 5. Log in as admin and choose "Configuration" in app header to configure users and published folders
 
-** NOTE! **
+**NOTE!**
+
 When setting up published folders, note that they should not be accessible via regular web access (= exposed to web server, where folder contents are accessible via browser). Using Mollify does not require web access to published folders as it can access the files through filesystem.
 
 But since Mollify cannot prevent the web server from serving those files, there are two options how to prevent it:
 
 1. Place all published folders outside www root. With this option, there is no way users can access the files with browser via Apache. Only PHP has to have read and write access to the folders.
-2. Prevent access with web server access rules, for example htaccess rule "deny from all" in Apache.
+2. Prevent access with web server access rules, for example htaccess rule "`deny from all`" in Apache.
 
 In all cases, published folders should not be located under Mollify folders (not client or backend), as this makes upgrading difficult.
 
