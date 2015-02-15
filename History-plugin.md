@@ -10,6 +10,8 @@ Versioned files are shown in the file listing, where they can be viewed, removed
 
 # Installation & Configuration
 
+History plugin requires Mollify version 2.6 or later.
+
 History plugin is installed with following steps:
 
 1. Extract plugin zip package into "backend/plugin" folder
