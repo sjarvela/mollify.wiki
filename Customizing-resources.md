@@ -1,7 +1,5 @@
 Mollify allows storing customized versions of resources outside Mollify folders, which makes updates easier.
 
-# Suggested resource customization
-
 To avoid losing customizations when updating Mollify version, set up a customizations folder in the mollify root, instead of inside any of the folders in the Mollify package.
 
 Suggested folder structure is:
@@ -61,5 +59,5 @@ Customizations location is defined in configuration.php with following setting:
 Now any text resources are first searched from this folder.
 
 For example customizing LostPassword plugin texts:
-# Copy "backend/plugin/LostPassword/PluginLostPasswordMessages.txt" into customizations folder defined in configuration.php
-# Make your own modifications
+1. Copy "`backend/plugin/LostPassword/PluginLostPasswordMessages.txt`" into customizations folder defined in `configuration.php`
+2. Make your own modifications
