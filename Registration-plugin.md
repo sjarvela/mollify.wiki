@@ -91,9 +91,9 @@ To give folder properties, use following syntax:
 		)
 	);
 
-Property "name" (optional) can set a name different than the default.
+Property "`name`" (optional) can set a name different than the default.
 
-Property "permissions" can set assigned folder permissions for the new user. If only single string value given, it is assumed to be filesystem item access permission (see [Permissions]).
+Property "`permissions`" can set assigned folder permissions for the new user. If only single string value given, it is assumed to be filesystem item access permission (see [Permissions]).
 
 To give other permissions (see [Permissions]), use array syntax:
 
@@ -118,14 +118,14 @@ To give other permissions (see [Permissions]), use array syntax:
 
 For user folders definition in backend configuration, the parameters are:
   *  "`path`" is the place where user folders are created, use a folder that is not published.
-  * "`folder_name`" is a name for the folder. Leave it out if you want to name it after the user.
+  *  "`folder_name`" is a name for the folder. Leave it out if you want to name it after the user.
   *  "`add_to_users`" is a list of user ids that also see this folder. Useful for listing admins who need to control these folders.
   *  "`permissions`" is the list of permissions assigned to the created folder. By default, user will get read/write/delete permission, but with this option all permissions can be defined in the same way as explained in chapter Folders.
 
 # Registration process
 
-Once registration plugin is installed, registration page is at "`http://[PATH_TO_MOLLIFY]/?v=registration/new`".
+Once registration plugin is installed, login page will display registration link. Optionally, registration page can be opened diractly with url "`http://[PATH_TO_MOLLIFY]/?v=registration/new`".
 
-Users can fill out the form presented, and they will receive a notification mail. Mail provides a link that will confirm the registration.
+Users can fill out the form presented, and they will receive a notification mail after completing the form. Mail provides a link for confirming the registration.
 
 Optionally confirmation can be done at "`http://[PATH_TO_MOLLIFY]/?v=registration/confirm&email=[EMAIL]`", where `[EMAIL]` is the email address (in url encoded format) given in registration. This opens a form where the registration key is required.
