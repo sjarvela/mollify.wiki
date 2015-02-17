@@ -4,31 +4,39 @@ Following settings are available in client configuration:
 	<script type="text/javascript">
 		$(document).ready(function() {
 			mollify.App.init({
-				"service-path": "backend/",			// service path
+				"service-path": "backend/",				// service path
 				"limited-http-methods" : false,			// limited HTTP methods
-				"view-url": false,				// reflect view in url
-				"file-view": {					// file view options
-					"drop-type": ...,			// customize drag&drop operation
+				"view-url": false,						// reflect view in url
+				"file-view": {							// file view options
+					"drop-type": ...,					// customize drag&drop operation
 					"create-empty-file-action": false,	// create empty file
 					"default-view-mode": "list",		// default view mode
 					"icon-view-thumbnails": false,		// show icon thumbnails in icon view mode
 					"list-view-columns": {
-						...				// file list column setup
+						...								// file list column setup
 					},
 					...
 				}},
 				[
-					...					// client plugins
+					...									// client plugins
 				]
 			);
 		});
 	</script>
 
-## Service path (`service-path`)
+## General
+
+### Service path (`service-path`)
 
 Location of the backend script relative to the index.html file.
 
-## Reflect view in URL (`view-url`)
+### Limited HTTP methods (`limited-http-methods`)
+
+Some servers don't support HTTP methods other than GET and POST, and fail when PUT or DELETE are used. These are used in the Mollify REST API, and if server does not support these, some operations fail.
+
+By setting this option to `true`, client can be set to limit the methods to GET and POST.
+
+### Reflect view in URL (`view-url`)
 
 Mollify can reflect the current view in the browser url (if browser supports history pushState). By default this is disabled.
 
