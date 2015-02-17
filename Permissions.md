@@ -92,4 +92,4 @@ Example 4, if user U1 belongs to group G1 and G2, and following permissions are 
   * group G1 default: `rw` (read/write, no delete)
   * group G2 default: `rwd` (read&write&delete)
 
-Effective permission for user U1 default permission is "read&write&delete", because group rights are with same priority and greater applies (read&write&delete, see [https://code.google.com/p/mollify/wiki/Permissions?#Permission:_Filesystem_item_access permission values list]).
+Effective permission for user U1 default permission is "read&write&delete", because group rights are with same priority and greater applies (read&write&delete, see [[permission values list|#22-permission-filesystem-item-access]]).
