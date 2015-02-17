@@ -9,3 +9,5 @@
  * [[File viewer editor|FileViewerEditor-plugin]]
  * [[Registration|Registration-plugin]]
 * [[Permissions|Permissions]]
+* Customizations
+ * [[Resources|Customizing-resources]]
