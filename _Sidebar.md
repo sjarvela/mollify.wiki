@@ -6,3 +6,4 @@
 * [[Plugins|Plugins]]
  * [[Quota|Quota-plugin]]
  * [[History|History-plugin]]
+ * [[File viewer editor|FileViewerEditor-plugin]]
