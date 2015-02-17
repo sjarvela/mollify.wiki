@@ -11,3 +11,4 @@
 * [[Permissions|Permissions]]
 * Customizations
  * [[Resources|Customizing-resources]]
+ * [[Client resource map|Client-resource-map]]
