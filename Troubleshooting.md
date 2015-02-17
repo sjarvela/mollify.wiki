@@ -74,21 +74,7 @@ With IIS server, JSON file downloads may require configuration:
 
 Mollify uses REST HTTP protocol for the requests, which means all HTTP methods (ie. GET, PUT, POST and DELETE) must be supported by the web server. If these are not supported, many operations will fail (error in the server log indicate protocol error or missing resource).
 
-To fix this, Mollify can be set to operate on limited HTTP methods mode by adding following setting in configuration.php: 
-
-	$CONFIGURATION = array(
-		...,
-		"enable_limited_http_methods" => TRUE
-	);
-
-and following client setting into the index.html (merge into your existing settings):
-
-	<script type="text/javascript">
-		mollify.App.init({
-			...,
-			"limited-http-methods": true,
-		});
-	</script>
+To fix this, Mollify can be set to operate on [[limited HTTP methods mode|Backend-configuration-options#limited-http-methods-enable_limited_http_methods]].
 
 ## Filenames have corrupted chars, or file upload/download does not work with special chars
 
