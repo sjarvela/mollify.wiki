@@ -7,3 +7,4 @@
  * [[Quota|Quota-plugin]]
  * [[History|History-plugin]]
  * [[File viewer editor|FileViewerEditor-plugin]]
+ * [[Registration|Registration-plugin]]
