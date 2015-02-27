@@ -12,3 +12,4 @@
 * Customizations
  * [[Resources|Customizing-resources]]
  * [[Client resource map|Client-resource-map]]
+* [[Change log|Change-log]]
