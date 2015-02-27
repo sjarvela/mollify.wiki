@@ -8,6 +8,7 @@
  * [[History|History-plugin]]
  * [[File viewer editor|FileViewerEditor-plugin]]
  * [[Registration|Registration-plugin]]
+ * [[Archiver|Archiver-plugin]]
 * [[Permissions|Permissions]]
 * Customizations
  * [[Resources|Customizing-resources]]
