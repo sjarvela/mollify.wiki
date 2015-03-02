@@ -26,7 +26,7 @@ Value "COMPRESSOR" is the method used for compressing files, options are:
   * `native` Uses OS native tools to create the package (not available on all platforms)
   * `raw` PHP implementation of zip packaging
 
-Values "`enable_download`", "`enable_compress`" and "`enable_extract`" control whether archiver actions are available.
+Values "`enable_download`", "`enable_compress`" and "`enable_extract`" control whether archiver actions "download", "compress" and "extract" are available.
 
 By default, all actions are enabled, but with this option they can be disabled.
 
