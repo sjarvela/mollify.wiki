@@ -5,6 +5,7 @@ Following settings are available in client configuration:
 		$(document).ready(function() {
 			mollify.App.init({
 				"service-path": "backend/",				// service path
+				"service-param": false,				// service param
 				"view-url": false,						// reflect view in url
 				"file-view": {							// file view options
 					"drop-type": ...,					// customize drag&drop operation
@@ -28,6 +29,12 @@ Following settings are available in client configuration:
 ### Service path (`service-path`)
 
 Location of the backend script relative to the index.html file.
+
+### Service param (`service-param`)
+
+By default, REST API service is part of the request path, for example "http://host/mollify/backend/r.php/request/path/", where "request/path" would be the service requested.
+
+Some servers don't support this format, and PHP application does not receive the service path at all. In this cases, enabling `service-param`, these requests are transformed into using URL parameter "http://host/mollify/backend/r.php?sp=request/path/"
 
 ### Reflect view in URL (`view-url`)
 
