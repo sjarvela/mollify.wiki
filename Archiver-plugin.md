@@ -4,7 +4,7 @@ Archiver plugin is built-in plugin that provides possibility to extract zip arch
 
 ### Backend
 
-Archiver plugin does not have any parameters. Configure plugin by adding following into configuration.php (or merge into existing plugins array):
+Configure plugin by adding following into configuration.php:
 
 
         $CONFIGURATION = array(
@@ -30,8 +30,7 @@ Values "enable_download", "enable_compress" and "enable_extract" control whether
 
 ## Client
 
-Add following into client settings:
-
+Add following into client configuration:
 
 	<script type="text/javascript">
 		mollify.App.init({
