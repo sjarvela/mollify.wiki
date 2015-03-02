@@ -1,4 +1,11 @@
-## 2.6.4 ##
+### 2.6.5
+
+Released 2015/3/2
+
+* New client configuration option: service param
+* Small fixes and improvements
+
+### 2.6.4
 
 Released 2015/2/21
 
