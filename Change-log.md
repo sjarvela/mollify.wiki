@@ -2,7 +2,7 @@
 
 Released 2015/3/2
 
-* New client configuration option: service param
+* New client configuration option: [[service param||Client-configuration-options#service-param-service-param]]
 * Small fixes and improvements
 
 ### 2.6.4
