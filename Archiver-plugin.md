@@ -2,6 +2,8 @@ Archiver plugin is built-in plugin that provides possibility to extract zip arch
 
 ## Configuration
 
+### Backend
+
 Archiver plugin does not have any parameters. Configure plugin by adding following into configuration.php (or merge into existing plugins array):
 
 
@@ -25,6 +27,8 @@ Value "COMPRESSOR" is the method used for compressing files, options are:
   * `raw` PHP implementation of zip packaging
 
 Values "enable_download", "enable_compress" and "enable_extract" control whether archiver actions are available. By default, all actions are enabled, but with this option they can be disabled (by settings FALSE).
+
+## Client
 
 Add following into client settings:
 
