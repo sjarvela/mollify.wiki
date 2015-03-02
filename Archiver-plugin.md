@@ -28,7 +28,7 @@ Value "COMPRESSOR" is the method used for compressing files, options are:
 
 Values "enable_download", "enable_compress" and "enable_extract" control whether archiver actions are available. By default, all actions are enabled, but with this option they can be disabled (by settings FALSE).
 
-## Client
+### Client
 
 Add following into client configuration:
 
