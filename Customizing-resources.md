@@ -59,5 +59,6 @@ Customizations location is defined in configuration.php with following setting:
 Now any text resources are first searched from this folder.
 
 For example customizing LostPassword plugin texts:
+
 1. Copy "`backend/plugin/LostPassword/PluginLostPasswordMessages.txt`" into customizations folder defined in `configuration.php`
 2. Make your own modifications
