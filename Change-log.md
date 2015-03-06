@@ -19,3 +19,5 @@ Released 2015/2/21
 
 * Delete root folder contents
 * Small improvements
+
+Older change log can be found at https://code.google.com/p/mollify/wiki/ChangeLog
