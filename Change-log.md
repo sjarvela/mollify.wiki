@@ -1,3 +1,11 @@
+### 2.6.6
+
+Released 2015/3/6
+
+* Metadata DB item id field truncated
+* Icon view PDF icon
+* Updater improvements
+
 ### 2.6.5
 
 Released 2015/3/2
