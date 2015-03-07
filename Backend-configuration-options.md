@@ -42,7 +42,9 @@ Following settings are available in backend configuration:
 
 ## Debug mode (`debug`)
 
-Enables backend debug mode. This writes debug information to PHP error log and enables debug url, used for [Troubleshooting troubleshooting]. Possible values are TRUE and FALSE (default).
+Enables backend debug mode. This writes debug information to PHP error log and enables debug url, used for [[troubleshooting|Troubleshooting]].
+
+Possible values are `TRUE` and `FALSE` (default).
 
 ## Server timezone (`timezone`)
 
@@ -219,6 +221,16 @@ With this setting, all the published folders can be restricted into specified fi
 ## Customizations folder (`customizations_folder`)
 
 Location where customized resources are located.
+
+See [[customization|Customizing-resources]] for more info.
+
+Also, see option "Customizations folder URL".
+
+## Customizations folder URL (`customizations_folder_url`)
+
+This defines the URL where this folder is accessible, and is needed for serving plugin resources from the customization folder.
+
+See [[customization|Customizing-resources]] for more info.
 
 ## Disable /dev/urandom access (`no_dev_urandom`)
 
