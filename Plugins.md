@@ -8,9 +8,9 @@ For syntax on how to register plugin in client or backend configuration, see [[C
 
 Additional plugins, which are not included in installation package, are installed simply by unzipping the package into "backend/plugin" folder, and registering them in configuration according to instructions.
 
-Whenever backend plugins are installed or updated, open the Mollify updater util to check if database update is required.
-
 For installing plugins outside installation folder, see [[customization instructions|Customizing-resources#plugins]].
+
+Whenever backend plugins are installed or updated, open the Mollify updater util to check if database update is required.
 
 # Available plugins
 
