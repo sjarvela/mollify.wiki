@@ -44,6 +44,20 @@ For example, following loads custom localizations file for Registration plugin:
 	});
 
 
+# Plugins
+
+Plugins can be located in the customizations folder. This allows, for example, creating custom version of built-in plugin, or placing separately downloaded plugins outside from the installation plugin folder. This makes upgrades easier, when new version does not remove or overwrite these plugins.
+
+Plugins located in customization folder are marked with setting `"custom" => TRUE`, for example:
+
+	"plugins" => array(
+		"Comment" => array(
+			"custom" => TRUE
+		),
+	)
+
+With this configuration, it is expected that plugin "Comments" is found under `"[customization_folder]/plugins/Comment"`.
+
 # Backend texts
 
 When a backend feature needs text resources, these are stored in a text file. With a customizations location defined, Mollify will look for any text resource from that location first.
