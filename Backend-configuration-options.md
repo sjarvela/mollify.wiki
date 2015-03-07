@@ -36,7 +36,7 @@ Following settings are available in backend configuration:
 		"enable_folder_protection" => FALSE,				// enable folder protection,
 		"published_folders_root" => NULL				// published folders root,
 		"customizations_folder" => NULL,				// customizations folder location
-		"no_udev_random" => FALSE					// disable PHPPass lib /dev/urandom
+		"no_dev_urandom" => FALSE					// disable PHPPass lib /dev/urandom
 	);
 
 
@@ -216,6 +216,10 @@ This feature requires GD library installed (http://php.net/manual/en/image.insta
 
 With this setting, all the published folders can be restricted into specified filesystem location. For example value "/data/folders" would mean that all folders must be under this folder, and for example publishing folder with path "Test" would mean path "/data/folders/Test"
 
-## Disable /dev/urandom access (`no_udev_random`)
+## Customizations folder (`customizations_folder`)
+
+Location where customized resources are located.
+
+## Disable /dev/urandom access (`no_dev_urandom`)
 
 With this setting, PHPass library can be prevented accessing /dev/urandom (used for generating random sequences). By default FALSE
