@@ -14,6 +14,18 @@ Suggested folder structure is:
 
 Under folder "custom", create all custom plugins, stylesheets and localizations.
 
+Customization folder location is defined in [[configuration|Backend-configuration-options#customizations-folder-customizations_folder]].
+
+For example:
+
+	$CONFIGURATION = array(
+		...
+		"customizations_folder" => "/htdocs/mollify/custom/",
+		"customizations_folder_url" => "http://myhost/mollify/custom/",
+	)
+
+The option '`customizations_folder_url`' defines the URL where this folder is accessignle, and is needed for serving plugin resources from the customization folder.
+
 # Client resources
 
 Using resource map feature ([ClientResourceMap]), different resources can be mapped into custom location. These include any client loaded resources:
