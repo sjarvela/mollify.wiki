@@ -68,7 +68,9 @@ Plugins located in customization folder are marked with setting `"custom" => TRU
 		),
 	)
 
-With this configuration, it is expected that plugin "Comments" is found under `[customization_folder]/plugins/Comment`.
+All plugins must be located inside folder "plugin" under the customization folder.
+
+For example, with previous example, it is expected that plugin "Comments" is found under `[customization_folder_location]/plugin/Comment`.
 
 # Backend texts
 
