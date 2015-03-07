@@ -36,6 +36,7 @@ Following settings are available in backend configuration:
 		"enable_folder_protection" => FALSE,				// enable folder protection,
 		"published_folders_root" => NULL				// published folders root,
 		"customizations_folder" => NULL,				// customizations folder location
+		"customizations_folder_url" => NULL,				// customizations folder URL
 		"no_dev_urandom" => FALSE					// disable PHPPass lib /dev/urandom
 	);
 
@@ -228,7 +229,7 @@ Also, see option "Customizations folder URL".
 
 ## Customizations folder URL (`customizations_folder_url`)
 
-This defines the URL where this folder is accessible, and is needed for serving plugin resources from the customization folder.
+This option defines the URL where the customization folder is accessible, and is needed for serving plugin resources from the customization folder.
 
 See [[customization|Customizing-resources]] for more info.
 
