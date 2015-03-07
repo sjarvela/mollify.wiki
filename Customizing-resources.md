@@ -14,7 +14,7 @@ Suggested folder structure is:
 
 Under folder "custom", create all custom plugins, stylesheets and localizations.
 
-Customization folder location is defined in [[configuration|Backend-configuration-options#customizations-folder-customizations_folder]].
+Customization folder location and URL are defined in [[configuration|Backend-configuration-options#customizations-folder-customizations_folder]].
 
 For example:
 
@@ -24,11 +24,11 @@ For example:
 		"customizations_folder_url" => "http://myhost/mollify/custom/",
 	)
 
-The option '`customizations_folder_url`' defines the URL where this folder is accessignle, and is needed for serving plugin resources from the customization folder.
+The option '`customizations_folder_url`' defines the URL where this folder is accessible, and is needed for serving plugin resources from the customization folder.
 
 # Client resources
 
-Using resource map feature ([ClientResourceMap]), different resources can be mapped into custom location. These include any client loaded resources:
+Using [[client resource map|Client-resource-map]], different resources can be mapped into custom location. These include any client loaded resources:
   * plugin texts
   * plugin javascripts
   * plugin css
@@ -58,7 +58,7 @@ For example, following loads custom localizations file for Registration plugin:
 
 # Plugins
 
-Plugins can be located in the customizations folder. This allows, for example, creating custom version of built-in plugin, or placing separately downloaded plugins outside from the installation plugin folder. This makes upgrades easier, when new version does not remove or overwrite these plugins.
+Plugins can be also located in the customizations folder. This allows, for example, creating custom version of built-in plugin, or placing separately downloaded plugins outside the installation plugin folder, which makes upgrades easier as new version package does not remove or overwrite these plugins.
 
 Plugins located in customization folder are marked with setting `"custom" => TRUE`, for example:
 
