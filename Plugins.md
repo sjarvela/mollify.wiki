@@ -10,6 +10,8 @@ Additional plugins, which are not included in installation package, are installe
 
 Whenever backend plugins are installed or updated, open the Mollify updater util to check if database update is required.
 
+For installing plugins outside installation folder, see [[customization instructions|Customizing-resources#plugins]].
+
 # Available plugins
 
 ## Commercial Plugins
