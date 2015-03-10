@@ -8,6 +8,7 @@ Following settings are available in client configuration:
 				"service-param": false,					// service param
 				"languages": {},						// languages
 				"view-url": false,						// reflect view in url
+				"app-element-id": "mollify",					// application element ID
 				"file-view": {							// file view options
 					"drop-type": ...,					// customize drag&drop operation
 					"create-empty-file-action": false,	// create empty file
@@ -40,6 +41,10 @@ Some servers don't support this format, and PHP application does not receive the
 ### Languages (`languages`)
 
 See [[languages|Languages]]
+
+### Application element ID (`app-element-id`)
+
+By default, Mollify expects to find div element with ID "mollify" from the HTML page. With this setting, the element ID can be customized.
 
 ### Reflect view in URL (`view-url`)
 
