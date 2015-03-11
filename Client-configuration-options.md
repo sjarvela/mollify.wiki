@@ -61,11 +61,11 @@ See [[uploader|Uploader]]
 ### Drag&drop operation (`drop-type`)
 
 By default, drag&drop has following logic:
-  * if dragging single item, and it is from same root folder, item is moved
-  * if dragging single item, and it is from different root folder, item is copied
+  * if dragging single item, and it is from same root folder than the target folder, item is moved
+  * if dragging single item, and it is from different root folder than the target folder, item is copied
   * if dragging multiple items, items are copied
 
-With this setting it is possible to customize the operation.
+With this setting it is possible to customize the drag&drop operation.
 
 Setting can have single constant value that is applied always, for example:
 
@@ -101,7 +101,7 @@ Also, value can be a function where custom logic can be defined, for example:
 
 In this example multiple items are always copied, and single item copied when dragged from different root folder.
 
-Values can be "copy" or "move".
+Possible return values from this function can be "`copy`" or "`move`".
 
 ### Create empty file (`create-empty-file-action`)
 
