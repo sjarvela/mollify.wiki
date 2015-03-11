@@ -8,7 +8,7 @@ Following settings are available in client configuration:
 				"service-param": false,					// service param
 				"languages": {},						// languages
 				"view-url": false,						// reflect view in url
-				"app-element-id": "mollify",					// application element ID
+				"app-element-id": "mollify",				// application element ID
 				"html5-uploader": {},						// uploader
 
 				"file-view": {							// file view options
@@ -145,7 +145,7 @@ Mollify provides following columns:
 
 Following plugins provide more column data:
 
-  * [http://code.google.com/p/mollify/wiki/CommentsPlugin#File_list_columns Comments]
+  * [[Comments|Comments-plugin#file-list-columns]]
 
 Column settings accepts following settings:
 
