@@ -19,7 +19,9 @@ To avoid server side max upload size restrictions, following HTML5 options are a
 
 ### Chunked upload
 
-Chunked uploading uploads smaller pieces at once, where each piece is smaller than the max size allowed. Following setting enables chunked upload:
+Chunked uploading uploads smaller pieces at once, where each piece is smaller than the max size allowed. 
+
+Following setting enables chunked upload (value in bytes):
 
 	"html5-uploader": {
 		maxChunkSize: 100000
@@ -28,7 +30,9 @@ Chunked uploading uploads smaller pieces at once, where each piece is smaller th
 
 ### Stream upload
 
-Stream uploading uses HTTP PUT method for sending file contents as a stream. Following client setting that enables stream upload:
+Stream uploading uses HTTP PUT method for sending file contents as a stream.
+
+Following client setting that enables stream upload:
 
 	"html5-uploader": {
 		multipart: false
