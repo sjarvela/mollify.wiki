@@ -4,26 +4,30 @@ Following settings are available in backend configuration:
 	$CONFIGURATION = array(
 		"debug" => FALSE,						// debug mode
 		"debug_log" => NULL,
+
 		"timezone" => NULL,						// server timezone
 		"host_public_address" => NULL,					// host public address
-		"email_login" => FALSE,						// allow email login
 		"session_name" => NULL,						// Mollify session name
 		"session_time" => 7200,						// Mollify session time
+
+		"published_folders_root" => NULL				// published folders root,
+		"customizations_folder" => NULL,				// customizations folder location
+		"customizations_folder_url" => NULL,				// customizations folder URL
+		"email_login" => FALSE,						// allow email login
+		"authentication_methods" => array("pw"),			// supported authentication methods
 		"enable_limited_http_methods" => FALSE,				// limited HTTP methods
 		"support_output_buffer" => FALSE,				// support for output buffer
 		"mime_types" => array(),					// MIME types
-		"enable_change_password" => TRUE,				// enable change password
-		"enable_descriptions" => FALSE,					// enable descriptions
-		"enable_mail_notification" => FALSE,				// enable email notification
+
 		"mail_notificator_class" => "mail/MailNotificator.class.php",	// mail notificator class
 		"mail_notification_from" => "Admin",				// mail notification sender
-		"enable_retrieve_url" => FALSE,					// enable URL retrieve
+
 		"url_retriever_class" => "UrlRetriever.class.php",		// URL retriever implementation
 		"allowed_file_upload_types" => array(),				// allowed file upload types
 		"forbidden_file_upload_types" => array(),	// forbidden file upload types
+		"upload_temp_dir" => NULL,					
 		"new_folder_permission_mask" => 0755,				// new folder permission mask
-		"convert_filenames" => FALSE,					// convert filesystem filenames
-		"authentication_methods" => array("pw"),			// supported authentication methods
+
 		"ldap_server" => NULL,						// LDAP server address
 		"ldap_use_starttls" => FALSE,					// LDAP TLS
 		"ldap_conn_string" => NULL,					// LDAP connection string
@@ -31,13 +35,16 @@ Following settings are available in backend configuration:
 		"ldap_base_dn" => NULL,
 		"ldap_bind_dn" => NULL,
 		"ldap_bind_pw" => NULL,
-		"upload_temp_dir" => NULL,					
+
+		"convert_filenames" => FALSE,					// convert filesystem filenames
+		"no_dev_urandom" => FALSE,					// disable PHPPass lib /dev/urandom
+
+		"enable_change_password" => TRUE,				// enable change password
+		"enable_descriptions" => FALSE,					// enable descriptions
+		"enable_mail_notification" => FALSE,				// enable email notification
+		"enable_retrieve_url" => FALSE,					// enable URL retrieve
 		"enable_thumbnails" => TRUE,
 		"enable_folder_protection" => FALSE,				// enable folder protection,
-		"published_folders_root" => NULL				// published folders root,
-		"customizations_folder" => NULL,				// customizations folder location
-		"customizations_folder_url" => NULL,				// customizations folder URL
-		"no_dev_urandom" => FALSE					// disable PHPPass lib /dev/urandom
 	);
 
 
