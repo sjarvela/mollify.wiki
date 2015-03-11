@@ -98,8 +98,8 @@ If this is correct, then most likely your filesystem does not operate on UTF-8 (
 
 ## Zero byte download with WebDAV
 
-1. Add "include 'Sabre/DAV/UUIDUtil.php';" in Sabre.includes.php 
-2. Ensure write access in both "temp" and "data" folder
+1. Add "`include 'Sabre/DAV/UUIDUtil.php';`" in `Sabre.includes.php` 
+2. Ensure write access in both "`temp`" and "`data`" folder
 
 ## Downloaded files are corrupted
 
