@@ -10,6 +10,7 @@
  * [[History|History-plugin]]
  * [[File viewer editor|FileViewerEditor-plugin]]
  * [[Registration|Registration-plugin]]
+ * [[Comments|Comments-plugin]]
  * [[Archiver|Archiver-plugin]]
 * [[Permissions|Permissions]]
 * Customizations
