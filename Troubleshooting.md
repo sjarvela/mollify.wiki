@@ -57,7 +57,7 @@ Usually these are due to following content in `configuration.php` file:
 
 Some features, like sharing file links, requires the public URL to access the resources. If possible, Mollify will try to resolve this, but in some cases this information is not available.
 
-In this case, you need to define this manually with setting "host public address", see http://code.google.com/p/mollify/wiki/BackendSettings#Host_public_address_(_host_public_address_)
+In this case, you need to define this manually with setting "host public address", see option [[host public address|Backend-configuration-options#host-public-address-host_public_address]]
 
 ## Error "`Parse error: syntax error, unexpected '{'`"
 
@@ -86,7 +86,7 @@ If this is correct, then most likely your filesystem does not operate on UTF-8 (
 
 1. If you are using MySQL, make sure the charset used is UTF-8. See [[Configuration|Configuration]].
 
-2. Setup conversion as instructed in [http://code.google.com/p/mollify/wiki/BackendSettings#Convert_filesystem_filenames_(_convert_filenames_)]
+2. Setup conversion as instructed in [[configuration|Backend-configuration-options#convert-filesystem-filenames-convert_filenames]]
 
 ## Godaddy hosting and error "No input file specified"
 
@@ -103,6 +103,6 @@ If this is correct, then most likely your filesystem does not operate on UTF-8 (
 
 ## Downloaded files are corrupted
 
-Make sure configuration.php does not have any characters outside <?php - ?> tags, including spaces or line feeds. These characters are interpreted as output, and will corrupt file downloads.
+Make sure `configuration.php` does not have any characters outside `<?php` - `?>` tags, including spaces or line feeds. These characters are interpreted as output, and will corrupt file downloads.
 
-See troubleshooting step 1 to check your configuration.php.
+See troubleshooting step 1 to check your `configuration.php`.
