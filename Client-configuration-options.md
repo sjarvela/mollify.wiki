@@ -8,8 +8,8 @@ Following settings are available in client configuration:
 				"service-param": false,					// service param
 				"languages": {},						// languages
 				"view-url": false,						// reflect view in url
-				"app-element-id": "mollify",				// application element ID
-				"html5-uploader": {},						// uploader
+				"app-element-id": "mollify",			// application element ID
+				"html5-uploader": {},					// uploader
 
 				"file-view": {							// file view options
 					"drop-type": ...,					// customize drag&drop operation
