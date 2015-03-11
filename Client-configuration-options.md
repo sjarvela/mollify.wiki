@@ -9,6 +9,8 @@ Following settings are available in client configuration:
 				"languages": {},						// languages
 				"view-url": false,						// reflect view in url
 				"app-element-id": "mollify",					// application element ID
+				"html5-uploader": {},						// uploader
+
 				"file-view": {							// file view options
 					"drop-type": ...,					// customize drag&drop operation
 					"create-empty-file-action": false,	// create empty file
@@ -49,6 +51,10 @@ By default, Mollify expects to find div element with ID "mollify" from the HTML 
 ### Reflect view in URL (`view-url`)
 
 Mollify can reflect the current view in the browser url (if browser supports history pushState). By default this is disabled.
+
+### Uploader (`html5-uploader`)
+
+See [[uploader|Uploader]]
 
 ## File view options
 
