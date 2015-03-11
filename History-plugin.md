@@ -34,6 +34,8 @@ History plugin has following options:
 * `folder`: Server filesystem path to the folder where versions are managed (use absolute path)
 * `max_versions`: The maximum number of versions stored for each file. When number is exceeded, older versions are removed
 * `exclude_folders`: List of root folder IDs that are excluded from version handling
+* `store_current_on_restore`: Whether current file is versioned when older version is restored, by default TRUE
+* `version_on_copy`: Whether copy action over existing file will version the current file, by default TRUE
 
 **NOTE!** Folder used for version storage *should not* be
 
