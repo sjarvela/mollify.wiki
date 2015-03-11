@@ -2,7 +2,9 @@ Comments plugin is built-in plugin that provides possibility to comment any file
 
 ## Configuration
 
-Comments plugin does not require any options. Configure plugin by adding following into `configuration.php` (or merge into existing plugins array):
+### Backend
+
+Configure plugin by adding following into `configuration.php` (or merge into existing plugins array):
 
 	$CONFIGURATION = array(
 		...,
@@ -11,8 +13,9 @@ Comments plugin does not require any options. Configure plugin by adding followi
 		)
 	);
 
-And following into client settings:
+### Client
 
+Add following into client settings:
 
 	mollify.App.init({
 		...
