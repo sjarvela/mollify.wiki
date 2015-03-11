@@ -1,4 +1,4 @@
-Mollify has HTML5 uploader (based on [https://github.com/blueimp/jQuery-File-Upload JQuery-File-Upload]) which supports all HTML5 uploading features if browser has the capabilities.
+Mollify has HTML5 uploader (based on [JQuery-File-Upload](https://github.com/blueimp/jQuery-File-Upload)) which supports all HTML5 uploading features if browser has the capabilities.
 
 Uploader settings are defined in Mollify app init:
 
@@ -11,7 +11,7 @@ Uploader settings are defined in Mollify app init:
 	});
 
 
-JQuery-File-Upload options are available at [https://github.com/blueimp/jQuery-File-Upload/wiki/Options]
+For more options, see [JQuery-File-Upload options](https://github.com/blueimp/jQuery-File-Upload/wiki/Options)
 
 ## Avoiding server max upload size restrictions
 
