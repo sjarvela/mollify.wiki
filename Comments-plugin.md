@@ -42,3 +42,5 @@ Comments plugin provides comments count column with column id `comment-count`. F
 			new mollify.plugin.CommentPlugin()
 		]
 	});
+
+For more info, see [[file list column customization|Client-configuration-options#file-list-column-customization]].
