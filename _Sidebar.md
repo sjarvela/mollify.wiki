@@ -3,6 +3,7 @@
  * [[Client configuration options|Client-configuration-options]]
  * [[Backend configuration options|Backend-configuration-options]]
  * [[Languages|Languages]]
+ * [[Uploader|Uploader]]
 * [[Troubleshooting|Troubleshooting]]
 * [[Plugins|Plugins]]
  * [[Quota|Quota-plugin]]
