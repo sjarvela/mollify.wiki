@@ -2,7 +2,7 @@
 
 Released 2015/3/20
 
-* #12: Item path separator normalized to "/" in all OSes
+* Fixed issue #12: Item path separator normalized to "/" in all OSes
 * Fixed issue where file list column default properties not overridable
 
 ### 2.6.6
